@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Splitbon",
+    "slug": "splitbon",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "splitbon",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "nl.coen.splitbon"
+    },
+    "android": {
+      "package": "nl.coen.splitbon",
+      "adaptiveIcon": {
+        "backgroundColor": "#1F7A5C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Splitbon gebruikt de camera om je kassabon te lezen.",
+          "photosPermission": "Splitbon opent een foto van je kassabon om die te lezen.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
